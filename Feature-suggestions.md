@@ -16,8 +16,7 @@ Firecrawl
 #### RAGAS
 Evaluate LLM models https://docs.ragas.io/en/latest/
 #### Data processing and JSON structuring
-Get a screenshot of a meal-plan, recipe, workout etc. Convert it into a JSON format that Jibe understands so you can analyze in-app.
-Simply upload pictures, and the workouts get processed. If date or other critical information is missing that information will be asked.
+Get a screenshot of a meal-plan, recipe, workout or other data. Have it be processed and output as JSON with a specific schema for other applications to use.
 #### Math engine
 Wolfram alpha, symbollab and other graphing tools to help the model make accurate mathematical assessments when the user requires it to. Grounding it.
 #### Electronic circuit diagram and simulation engine
