@@ -1,6 +1,8 @@
 A list of some larger suggested features the Jarvis team to look at.
 
 ### Feature suggestions
+#### Tree-like chat architecture
+Be able to ask about certain parts of an answer, similar to how OpenWebUI does it. Generating a tree of knowledge in one chat/instance.
 #### Web exposure
 Expose the Jarvis user interface to the web - requiring a username and password login, intrusion detection, exponential retries, hidden behind a CDN, and 2-factor authentication.
 #### Obsidian/Personal files integration
