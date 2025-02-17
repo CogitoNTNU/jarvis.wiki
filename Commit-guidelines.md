@@ -23,7 +23,7 @@ Add any extra context in description if necessary.
   - Example: "feat!(TTS): changed API from REST to GraphQL"
   - The breaking changes should be added in the description.
   - Always include ! if there are breaking changes, even if you've fixed them on this commit, as other modules may have new features that haven't merged yet.
-- All messages start with <type>. A message can begin with one of these types:
+- All messages start with some type. A message can begin with one of these types:
   - build
   - chore
   - ci
