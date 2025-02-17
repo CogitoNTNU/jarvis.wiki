@@ -35,3 +35,5 @@ Add any extra context in description if necessary.
   - revert
   - style
   - test
+
+For further reading see [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/)
